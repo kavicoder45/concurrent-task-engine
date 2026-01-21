@@ -97,3 +97,6 @@ Key Characteristics of Interface Variables:
    Logic	status.compareAndSet(expected, new)	if (status == expected) { status = new; }
    Atomic Unit	Handled by the CPU Hardware (CAS instruction).	Handled by the JVM Software (Locking).
    Efficiency	Extremely fast for simple updates.	Slower because threads must be "parked" and "unparked."
+
+## Architecture Overview
+![img.png](img.png)
